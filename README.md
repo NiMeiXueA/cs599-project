@@ -8,7 +8,7 @@
 
 ## 技术栈
 
-- AI IDE: Trae CN
+- AI IDE: Claude Code, Codex
 - LLM: DeepSeek API（支持 OpenAI / Anthropic）
 - 框架: LangGraph + LangChain
 - Web: FastAPI + React 18 + TypeScript + Tailwind CSS
