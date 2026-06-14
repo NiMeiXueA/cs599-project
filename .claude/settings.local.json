@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(conda create *)",
+      "Bash(D:/miniconda3/envs/find-agent/python.exe *)",
+      "WebSearch",
+      "Bash(SHOW_THINKING=1 python *)",
+      "Bash(python *)",
+      "Bash(pip list *)",
+      "Bash(ruff check *)"
+    ]
+  }
+}
